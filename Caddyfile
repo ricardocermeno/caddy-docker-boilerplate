@@ -5,7 +5,7 @@
 	}
 }
 
-ideal.infinitysoft.tech {
+app.example.com {
 	encode gzip
 
 	handle /file-uploader/* {
@@ -22,7 +22,7 @@ ideal.infinitysoft.tech {
 	}
 }
 
-codeserver.infinitysoft.tech {
+codeserver.example.com {
 	encode gzip
 	
 	handle {
@@ -34,7 +34,7 @@ codeserver.infinitysoft.tech {
 	}
 }
 
-adminer.infinitysoft.tech {
+adminer.example.com {
 	encode gzip
 	
 	handle {
@@ -46,7 +46,7 @@ adminer.infinitysoft.tech {
 	}
 }
 
-apidian.infinitysoft.tech {
+api.example.com {
 	encode gzip
 	
 	handle {
